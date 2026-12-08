@@ -647,7 +647,6 @@
             <li><button onclick="navigateTo('experiences')" class="text-[#8993A3] hover:text-[#B9DDF7] transition-colors cursor-pointer">Experiences</button></li>
             <li><button onclick="navigateTo('foundation')" class="text-[#8993A3] hover:text-[#C7AD7A] transition-colors cursor-pointer">Foundation</button></li>
             <li><button onclick="navigateTo('partnerships')" class="text-[#8993A3] hover:text-[#B9DDF7] transition-colors cursor-pointer">Partnerships</button></li>
-            <li><button onclick="navigateTo('journal')" class="text-[#8993A3] hover:text-[#B9DDF7] transition-colors cursor-pointer">Journal</button></li>
             <li><button onclick="navigateTo('contact')" class="text-[#8993A3] hover:text-white transition-colors cursor-pointer">Contact</button></li>
             <li><a href="#terms" onclick="event.preventDefault(); openLegalModal('terms');" class="text-[#8993A3] hover:text-[#B9DDF7] transition-colors cursor-pointer inline-flex items-center gap-1.5"><span>Legal & Terms</span><i data-lucide="shield-check" class="w-3.5 h-3.5 text-[#B9DDF7]"></i></a></li>
           </ul>
@@ -669,24 +668,6 @@
               <button onclick="navigateTo('foundation')" class="text-[#8993A3] hover:text-[#C7AD7A] transition-colors flex items-center gap-2 cursor-pointer">
                 <span>Echo Foundation</span>
                 <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-[#C7AD7A]/10 text-[#C7AD7A] border border-[#C7AD7A]/25">In development</span>
-              </button>
-            </li>
-            <li>
-              <button onclick="navigateTo('collective')" class="text-[#8993A3] hover:text-white transition-colors flex items-center gap-2 cursor-pointer">
-                <span>Echo Collective</span>
-                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-white/5 text-[#8993A3] border border-white/10">Future development</span>
-              </button>
-            </li>
-            <li>
-              <button onclick="navigateTo('ventures')" class="text-[#8993A3] hover:text-white transition-colors flex items-center gap-2 cursor-pointer">
-                <span>Echo Ventures</span>
-                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-white/5 text-[#8993A3] border border-white/10">Future development</span>
-              </button>
-            </li>
-            <li>
-              <button onclick="navigateTo('journal')" class="text-[#8993A3] hover:text-white transition-colors flex items-center gap-2 cursor-pointer">
-                <span>Echo Journal</span>
-                <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-white/5 text-[#8993A3] border border-white/10">Future development</span>
               </button>
             </li>
           </ul>
@@ -806,81 +787,6 @@
           'Community Development & Resilience',
           'Pathways to Opportunity',
           'Initial Focus on Needs in Haiti'
-        ]
-      },
-      {
-        id: 'collective',
-        number: '03',
-        title: 'ECHO COLLECTIVE',
-        subtitle: 'Membership and relationships.',
-        category: 'FUTURE PLATFORM CONCEPT',
-        accent: '#78BCEB',
-        statusType: 'future-platform',
-        statusBadge: 'Future development',
-        statusTag: 'FUTURE DEVELOPMENT',
-        statusNote: 'Future relationship and membership platform concept; active membership benefits or sign-ups are not currently open.',
-        description:
-          'A future relationship and membership platform intended to connect individuals, professionals, entrepreneurs, and collaborators through community, access, and shared opportunity.',
-        longDescription:
-          'A future relationship and membership platform intended to connect individuals, professionals, entrepreneurs, and collaborators through community, access, and shared opportunity.',
-        image:
-          'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=85',
-        bentoSpan: 'lg:col-span-5',
-        highlights: [
-          'Future Relationship & Membership Platform',
-          'Community & Shared Opportunity',
-          'Cross-Disciplinary Collaboration',
-          'Future Phase Activation'
-        ]
-      },
-      {
-        id: 'ventures',
-        number: '04',
-        title: 'ECHO VENTURES',
-        subtitle: 'Business development and strategic opportunities.',
-        category: 'FUTURE PLATFORM CONCEPT',
-        accent: '#C6CBD3',
-        statusType: 'future-platform',
-        statusBadge: 'Future development',
-        statusTag: 'FUTURE DEVELOPMENT',
-        complianceNote: 'Future platform concept. No investment fund or regulated investment business is currently operating.',
-        description:
-          'A future platform for evaluating and developing business opportunities, strategic partnerships, entrepreneurship, and potential investment initiatives.',
-        longDescription:
-          'A future platform for evaluating and developing business opportunities, strategic partnerships, entrepreneurship, and potential investment initiatives. No investment fund or regulated investment business is currently operating.',
-        image:
-          'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85',
-        bentoSpan: 'lg:col-span-6',
-        highlights: [
-          'Business Opportunity Evaluation',
-          'Strategic Corporate Partnerships',
-          'Entrepreneurship Development',
-          'Future Phase Activation'
-        ]
-      },
-      {
-        id: 'journal',
-        number: '05',
-        title: 'ECHO JOURNAL',
-        subtitle: 'Media, culture, storytelling, and editorial.',
-        category: 'FUTURE PLATFORM CONCEPT',
-        accent: '#B9DDF7',
-        statusType: 'editorial-capability',
-        statusBadge: 'Future development',
-        statusTag: 'FUTURE DEVELOPMENT',
-        statusNote: 'Future editorial platform coming in a future phase; no placeholder articles are published.',
-        description:
-          'A future editorial platform for stories, perspectives, and conversations across culture, business, entrepreneurship, and community.',
-        longDescription:
-          'A future editorial platform for stories, perspectives, and conversations across culture, business, entrepreneurship, and community.',
-        image:
-          'https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=1200&q=85',
-        bentoSpan: 'lg:col-span-6',
-        highlights: [
-          'Stories & Perspectives',
-          'Culture & Business Conversations',
-          'Entrepreneurship & Community',
-          'Future Phase Activation'
         ]
       }
     ];
@@ -1010,7 +916,6 @@
       { id: 'experiences', label: 'Experiences', shortLabel: 'Experiences' },
       { id: 'foundation', label: 'Foundation', shortLabel: 'Foundation' },
       { id: 'partnerships', label: 'Partnerships', shortLabel: 'Partnerships' },
-      { id: 'journal', label: 'Journal', shortLabel: 'Journal' },
       { id: 'contact', label: 'Contact', shortLabel: 'Contact' }
     ];
 
@@ -1104,19 +1009,10 @@
     // --- VIEW 1: HOMEPAGE (9 SECTIONS) ---
     function getHomeHTML() {
       const heroPillarsHTML = ECOSYSTEM_PILLARS.map((pillar, idx) => {
-        const isLast = idx === ECOSYSTEM_PILLARS.length - 1;
         const isFoundation = pillar.id === 'foundation';
         const isExperiences = pillar.id === 'experiences';
-        const isLaunchFocus = isExperiences || isFoundation;
-
-        // Make Pillar 05 span full width of the 2-column grid on mobile/tablet so there is never an empty 6th slot
-        const colSpanClass = isLast
-          ? 'col-span-2 sm:col-span-2 lg:col-span-1 text-center lg:text-left'
-          : 'col-span-1 sm:col-span-1 lg:col-span-1 text-left';
-
-        const headerAlignClass = isLast
-          ? 'justify-center lg:justify-between gap-2'
-          : 'justify-between';
+        const colSpanClass = 'col-span-1 text-left';
+        const headerAlignClass = 'justify-between';
 
         return `
           <button
@@ -1146,7 +1042,7 @@
             </div>
 
             <!-- Refined Phased Operational Status Pill -->
-            <div class="pt-1.5 border-t border-white/5 flex items-center ${isLast ? 'justify-center lg:justify-start' : 'justify-start'}">
+            <div class="pt-1.5 border-t border-white/5 flex items-center justify-start">
               <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[8.5px] font-mono uppercase tracking-[0.16em] ${
                 isFoundation
                   ? 'bg-[#C7AD7A]/15 text-[#C7AD7A] border border-[#C7AD7A]/30'
@@ -1557,8 +1453,8 @@
               </button>
             </div>
 
-            <!-- 5-Pillar Architectural Bar with Phased Status Badges -->
-            <div class="mt-8 sm:mt-10 pt-6 border-t border-[#C6CBD3]/12 grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
+            <!-- Primary Launch Pillars Architectural Bar with Phased Status Badges -->
+            <div class="mt-8 sm:mt-10 pt-6 border-t border-[#C6CBD3]/12 grid grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto gap-3 sm:gap-4">
               ${heroPillarsHTML}
             </div>
 
@@ -1781,33 +1677,6 @@
               ${primaryPillarsHTML}
             </div>
 
-            <!-- TIER 2: THE FUTURE OF THE ECHO ECOSYSTEM CONTAINER -->
-            <div data-aos="fade-up" class="mt-12 lg:mt-16 rounded-3xl glass-panel p-6 sm:p-8 lg:p-12 border border-[#C6CBD3]/15 bg-gradient-to-b from-[#101827]/70 to-[#080B12]/90 shadow-2xl relative overflow-hidden">
-              <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#C6CBD3]/15">
-                <div class="space-y-2">
-                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-mono uppercase tracking-[0.22em] text-[#8993A3]">
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#8993A3]"></span>
-                    <span>STRATEGIC HORIZON • PILLARS 03–05</span>
-                  </div>
-                  <h3 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight">
-                    THE FUTURE OF THE ECHO ECOSYSTEM
-                  </h3>
-                  <p class="text-xs sm:text-sm text-[#8993A3] max-w-2xl leading-relaxed">
-                    These long-term concepts demonstrate the company's strategic vision and multi-platform architecture without overstating current operations.
-                  </p>
-                </div>
-                <div class="shrink-0">
-                  <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-[10px] font-mono uppercase tracking-[0.18em] bg-white/5 text-[#8993A3] border border-white/10">
-                    <span>PHASED ACTIVATION</span>
-                  </span>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8">
-                ${futureConceptsHTML}
-              </div>
-            </div>
-
             <!-- Inter-Section Scroll Bridge -->
             <div class="mt-20 flex flex-col items-center justify-center">
               <div class="text-[10px] font-mono uppercase tracking-[0.26em] text-[#8993A3] mb-3">
@@ -1830,64 +1699,6 @@
             })}
             <div class="divide-y divide-[#C6CBD3]/15 border-t border-b border-[#C6CBD3]/15">
               ${approachHTML}
-            </div>
-          </div>
-        </section>
-
-        <!-- SECTION 05 — ECHO VENTURES -->
-        <section class="py-24 lg:py-32 bg-[#080B12] relative overflow-hidden">
-          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-              <div data-aos="fade-right" class="lg:col-span-6 space-y-6">
-                ${renderSectionHeader({
-                  index: '05',
-                  eyebrow: 'ECHO VENTURES',
-                  title: 'TURNING IDEAS INTO OPPORTUNITIES.',
-                  description: 'Echo Ventures is the business development and strategic partnership arm of Echo Forever—structured to incubate original concepts and align collaborative platforms.',
-                  aos: 'fade-down'
-                })}
-                <div class="space-y-4 text-sm sm:text-base text-[#C6CBD3] leading-relaxed">
-                  <p>
-                    Operating as an internal concept incubator and strategic alliance platform, Echo Ventures focuses on bridging creative inspiration and disciplined execution. Rather than operating as a passive investment fund or broker, we collaborate with operators and corporate partners to develop durable commercial initiatives.
-                  </p>
-                  <div class="p-5 rounded-xl glass-panel border-l-2 border-l-[#B9DDF7] space-y-1">
-                    <div class="text-xs uppercase tracking-[0.2em] text-[#B9DDF7] font-semibold">
-                      Regulatory Compliance Guardrail
-                    </div>
-                    <p class="text-xs text-[#8993A3]">
-                      Echo Ventures is an internal enterprise incubator and strategic partnership platform. Echo Forever LLC does not offer securities, manage third-party investment funds, or provide regulated investment advisory services.
-                    </p>
-                  </div>
-                </div>
-                <div class="pt-4 flex flex-wrap gap-4">
-                  <button onclick="navigateTo('ventures')" class="magnetic-btn inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 text-sm bg-gradient-to-r from-[#B9DDF7] via-[#96CCF3] to-[#78BCEB] text-[#080B12] font-medium cursor-pointer">
-                    <span>Explore Echo Ventures</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                  </button>
-                  <button onclick="navigateTo('contact', { inquiryCategory: 'Business Partnerships' })" class="magnetic-btn inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 text-sm bg-[#101827]/70 text-white border border-[#C6CBD3]/25 hover:border-[#B9DDF7]/60 cursor-pointer">
-                    <span>Propose a Strategic Alliance</span>
-                  </button>
-                </div>
-              </div>
-
-              <div data-aos="fade-left" class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
-                ${[
-                  { title: 'Venture Concept Incubation', desc: 'Structuring and testing original commercial concepts born within the Echo Forever ecosystem.' },
-                  { title: 'Corporate Strategic Alliances', desc: 'Aligning brands and institutional capabilities to unlock new market channels.' },
-                  { title: 'Entrepreneurial Alignment', desc: 'Connecting visionary builders with the strategic relationships required to scale.' },
-                  { title: 'Long-Term Value Creation', desc: 'Prioritizing durable business fundamentals and brand integrity over short-term speculation.' }
-                ].map((card, idx) => `
-                  <div data-aos="fade-up" style="transition-delay: ${idx * 80}ms" class="p-6 rounded-2xl glass-panel hover:border-[#B9DDF7]/40 transition-all flex flex-col justify-between min-h-[210px]">
-                    <div class="w-9 h-9 rounded-lg bg-[#B9DDF7]/10 border border-[#B9DDF7]/30 flex items-center justify-center text-xs font-mono text-[#B9DDF7]">
-                      0${idx + 1}
-                    </div>
-                    <div class="mt-6">
-                      <h4 class="font-serif text-xl text-white mb-2">${card.title}</h4>
-                      <p class="text-xs sm:text-sm text-[#8993A3] leading-relaxed">${card.desc}</p>
-                    </div>
-                  </div>
-                `).join('')}
-              </div>
             </div>
           </div>
         </section>
@@ -2010,10 +1821,10 @@
                   tier: 'TIER 02',
                   name: 'Institutional Co-Programming',
                   audience: 'Enterprises, Research Groups & Industry Leaders',
-                  desc: 'Co-developed symposiums, custom executive roundtables, joint editorial briefings in Echo Journal, and targeted cross-industry forums.',
+                  desc: 'Co-developed symposiums, custom executive roundtables, joint thought leadership briefings, and targeted cross-industry forums.',
                   features: [
                     'Collaboratively curated dialogue themes & agendas',
-                    'Joint thought leadership dispatches in Echo Journal',
+                    'Joint thought leadership briefings',
                     'Targeted attendee curation & stakeholder matching',
                     'Dedicated post-forum strategic briefings'
                   ],
@@ -2025,7 +1836,7 @@
                   audience: 'Corporate Partners, Foundations & Multi-Year Sponsors',
                   desc: 'Comprehensive, multi-year parent institution partnership spanning experiences, community access, and philanthropic stewardship through Echo Foundation.',
                   features: [
-                    'Ecosystem-wide brand presence across all 5 pillars',
+                    'Presence across our primary launch platforms',
                     'Priority membership alignment for corporate delegates',
                     'Direct co-development of community initiatives in Haiti',
                     'Quarterly executive council participation'
@@ -2062,31 +1873,6 @@
                   </div>
                 </div>
               `).join('')}
-            </div>
-          </div>
-        </section>
-
-        <!-- SECTION 08 — EDITORIAL CAPABILITY -->
-        <section class="py-24 lg:py-32 bg-[#080B12]">
-          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
-              ${renderSectionHeader({
-                index: '08',
-                eyebrow: 'EDITORIAL CAPABILITY & RESEARCH',
-                title: 'IDEAS, PERSPECTIVES & INFLUENCE.',
-                description: 'Echo Journal represents our editorial capability in development. Official dispatches, leadership essays, and cultural frameworks will publish in alignment with our inaugural programming cycle.',
-                aos: 'fade-right'
-              })}
-              <div data-aos="fade-left" class="lg:mb-16">
-                <button onclick="navigateTo('journal')" class="magnetic-btn inline-flex items-center gap-2.5 rounded-full px-7 py-3.5 text-sm bg-[#101827]/70 text-white border border-[#C6CBD3]/25 hover:border-[#B9DDF7]/60 cursor-pointer">
-                  <span>Explore Editorial Capability</span>
-                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-              ${editorialAgendaHTML}
             </div>
           </div>
         </section>
@@ -2258,42 +2044,36 @@
               </div>
             </div>
 
-            <!-- SECTION 4: OPERATING APPROACH — CURRENT FOCUS VS FUTURE PLATFORMS -->
+            <!-- SECTION 4: OPERATING APPROACH — INITIAL FOCUS -->
             <div data-aos="fade-up" class="rounded-3xl bg-[#101827] border border-[#C6CBD3]/15 p-8 sm:p-12 lg:p-16 space-y-8">
               ${renderSectionHeader({
                 eyebrow: 'OPERATING APPROACH',
-                title: 'PHASED HORIZONS & DIVISION FOCUS.',
-                description: 'To ensure operational discipline, Echo Forever LLC clearly distinguishes its active initial focus from its structured development roadmap.'
+                title: 'PRIMARY PILLARS & DIVISION FOCUS.',
+                description: 'For the initial launch, Echo Forever LLC concentrates operational execution on two foundational pillars designed for immediate cultural and community impact.'
               })}
 
               <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-2">
-                <!-- Current Operating Focus -->
+                <!-- Echo Experiences -->
                 <div class="p-6 sm:p-8 rounded-2xl bg-[#080B12]/80 border border-[#B9DDF7]/35 space-y-4">
                   <div class="flex items-center justify-between">
                     <span class="text-xs font-mono uppercase tracking-[0.2em] text-[#B9DDF7]">INITIAL OPERATING FOCUS</span>
                     <span class="w-2 h-2 rounded-full bg-[#B9DDF7] animate-pulse"></span>
                   </div>
-                  <h3 class="font-serif text-2xl text-white">Echo Experiences & Echo Foundation Development</h3>
+                  <h3 class="font-serif text-2xl text-white">Echo Experiences</h3>
                   <p class="text-xs sm:text-sm text-[#C6CBD3] leading-relaxed">
                     Our initial operational priority centers on <strong>Echo Experiences</strong>—curating and hosting corporate gatherings, cultural experiences, networking events, panel discussions, and strategic partnerships, including our signature gathering <strong>The First Echo</strong> (May 15, 2027 • Location: To Be Announced).
                   </p>
-                  <p class="text-xs sm:text-sm text-[#C6CBD3] leading-relaxed">
-                    Alongside this operational focus, <strong>Echo Foundation</strong> advances in structured development as a dedicated community-impact initiative focused on education, youth opportunity, community development, and cultural preservation, with an enduring focus on Haiti.
-                  </p>
                 </div>
 
-                <!-- Future Platforms in Development -->
-                <div class="p-6 sm:p-8 rounded-2xl bg-[#080B12]/80 border border-white/10 space-y-4">
+                <!-- Echo Foundation -->
+                <div class="p-6 sm:p-8 rounded-2xl bg-[#080B12]/80 border border-[#C7AD7A]/35 space-y-4">
                   <div class="flex items-center justify-between">
-                    <span class="text-xs font-mono uppercase tracking-[0.2em] text-[#8993A3]">FUTURE PLATFORMS • IN DEVELOPMENT</span>
-                    <span class="text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-white/5 text-[#8993A3]">Roadmap</span>
+                    <span class="text-xs font-mono uppercase tracking-[0.2em] text-[#C7AD7A]">IN DEVELOPMENT • IMPACT PILLAR</span>
+                    <span class="w-2 h-2 rounded-full bg-[#C7AD7A]"></span>
                   </div>
-                  <h3 class="font-serif text-2xl text-white">Echo Collective, Echo Ventures & Echo Journal</h3>
+                  <h3 class="font-serif text-2xl text-white">Echo Foundation</h3>
                   <p class="text-xs sm:text-sm text-[#C6CBD3] leading-relaxed">
-                    As high-trust relationships mature through our initial gatherings, we will expand into the private relationship network of <strong>Echo Collective</strong>, the enterprise incubator and business development platform of <strong>Echo Ventures</strong>, and the intellectual publishing repository of <strong>Echo Journal</strong>.
-                  </p>
-                  <p class="text-xs sm:text-sm text-[#8993A3] leading-relaxed">
-                    These platforms are currently in structured development. Formal membership, collaborative programs, and editorial dispatches will be activated in subsequent phases.
+                    Alongside Echo Experiences, <strong>Echo Foundation</strong> advances in structured development as a dedicated community-impact initiative focused on education, youth opportunity, community development, and cultural preservation, with an enduring focus on Haiti.
                   </p>
                 </div>
               </div>
@@ -2510,112 +2290,6 @@
         `;
       }).join('');
 
-      const futureSectionHTML = `
-        <div data-aos="fade-up" class="rounded-3xl glass-panel p-8 sm:p-10 lg:p-12 border border-[#C6CBD3]/15 bg-gradient-to-b from-[#101827]/70 to-[#080B12]/90 shadow-2xl relative overflow-hidden">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#C6CBD3]/15">
-            <div class="space-y-2">
-              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-mono uppercase tracking-[0.22em] text-[#8993A3]">
-                <span class="w-1.5 h-1.5 rounded-full bg-[#8993A3]"></span>
-                <span>STRATEGIC HORIZON • PILLARS 03–05</span>
-              </div>
-              <h2 class="font-serif text-3xl sm:text-4xl text-white tracking-tight">
-                THE FUTURE OF THE ECHO ECOSYSTEM
-              </h2>
-              <p class="text-sm sm:text-base text-[#8993A3] max-w-2xl leading-relaxed">
-                These long-term concepts demonstrate the company's strategic vision and multi-platform architecture without overstating current operations.
-              </p>
-            </div>
-            <div class="shrink-0">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[10px] font-mono uppercase tracking-[0.18em] bg-white/5 text-[#8993A3] border border-white/10">
-                <span>PHASED ACTIVATION</span>
-              </span>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-8">
-            ${[
-              {
-                number: '03',
-                title: 'ECHO COLLECTIVE',
-                subtitle: 'Membership and relationships.',
-                desc: 'A future relationship and membership platform intended to connect individuals, professionals, entrepreneurs, and collaborators through community, access, and shared opportunity.',
-                guardrail: 'Future relationship and membership concept; active membership benefits or sign-ups are not currently open.',
-                statusBadge: 'FUTURE DEVELOPMENT',
-                category: 'Future development',
-                image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=85'
-              },
-              {
-                number: '04',
-                title: 'ECHO VENTURES',
-                subtitle: 'Business development and strategic opportunities.',
-                desc: 'A future platform for evaluating and developing business opportunities, strategic partnerships, entrepreneurship, and potential investment initiatives.',
-                guardrail: 'No investment fund or regulated investment business is currently operating.',
-                statusBadge: 'FUTURE DEVELOPMENT',
-                category: 'Future development',
-                image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85'
-              },
-              {
-                number: '05',
-                title: 'ECHO JOURNAL',
-                subtitle: 'Media, culture, storytelling, and editorial.',
-                desc: 'A future editorial platform for stories, perspectives, and conversations across culture, business, entrepreneurship, and community.',
-                guardrail: 'Coming in a future phase with zero placeholder or speculative articles.',
-                statusBadge: 'FUTURE DEVELOPMENT',
-                category: 'Future development',
-                image: 'https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=1200&q=85'
-              }
-            ].map((concept, i) => `
-              <div
-                data-aos="fade-up"
-                style="transition-delay: ${i * 90}ms"
-                class="rounded-2xl p-6 sm:p-7 glass-panel border border-[#C6CBD3]/15 flex flex-col justify-between bg-[#080B12]/80 hover:border-white/25 transition-all"
-              >
-                <div>
-                  <div class="relative h-44 -mx-6 -mt-6 sm:-mx-7 sm:-mt-7 mb-6 overflow-hidden rounded-t-2xl">
-                    <img src="${concept.image}" alt="${concept.title}" class="w-full h-full object-cover brightness-70" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#080B12] via-[#080B12]/40 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <span class="text-[10px] font-mono px-2.5 py-1 rounded-full bg-[#080B12]/85 text-white border border-white/15">
-                        PILLAR ${concept.number}
-                      </span>
-                    </div>
-                    <div class="absolute top-4 right-4">
-                      <span class="text-[9px] font-mono uppercase tracking-[0.16em] px-2.5 py-1 rounded-full bg-[#080B12]/85 text-[#8993A3] border border-white/10 font-semibold font-mono">
-                        ${concept.statusBadge}
-                      </span>
-                    </div>
-                  </div>
-
-                  <h3 class="font-serif text-2xl text-white tracking-tight mb-1.5">
-                    ${concept.title}
-                  </h3>
-
-                  <div class="text-xs font-mono uppercase tracking-[0.16em] text-[#B9DDF7]/80 mb-3">
-                    ${concept.subtitle}
-                  </div>
-
-                  <p class="text-xs sm:text-sm text-[#C6CBD3] leading-relaxed mb-4">
-                    ${concept.desc}
-                  </p>
-
-                  <div class="p-3 rounded-xl bg-[#101827]/60 border border-white/5 text-[10.5px] text-[#8993A3] leading-relaxed italic">
-                    ${concept.guardrail}
-                  </div>
-                </div>
-
-                <div class="pt-5 mt-6 border-t border-white/5 flex items-center justify-between text-[10.5px] font-mono text-[#8993A3]">
-                  <span class="inline-flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-[#8993A3]"></span>
-                    <span>${concept.category}</span>
-                  </span>
-                  <span>ECHO FOREVER / ${concept.number}</span>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-        </div>
-      `;
-
       return `
         <div class="py-16 lg:py-24">
           <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 lg:space-y-20">
@@ -2624,20 +2298,17 @@
                 <span>HOUSE OF BRANDS ARCHITECTURE</span>
               </div>
               <h1 class="font-serif text-4xl sm:text-6xl text-white tracking-tight leading-[1.08]">
-                ONE PARENT COMPANY. MULTIPLE PLATFORMS. ONE ENDURING VISION.
+                ONE PARENT COMPANY. FOCUSED PLATFORMS. ONE ENDURING VISION.
               </h1>
               <p class="text-lg text-[#C6CBD3] leading-relaxed">
-                ECHO FOREVER is the parent company developing a connected ecosystem of platforms. Each has a distinct purpose and a shared commitment to creating opportunity and lasting value.
+                ECHO FOREVER is the parent company behind our initial launch platforms—Echo Experiences and Echo Foundation. Each has a distinct purpose and a shared commitment to creating opportunity and lasting value.
               </p>
             </div>
 
-            <!-- TIER 1: INITIAL OPERATING FOCUS & DEVELOPMENT FOCUS (Echo Experiences & Echo Foundation) -->
+            <!-- PRIMARY LAUNCH PLATFORMS (Echo Experiences & Echo Foundation) -->
             <div class="space-y-8">
               ${primaryListHTML}
             </div>
-
-            <!-- TIER 2: THE FUTURE OF THE ECHO ECOSYSTEM CONTAINER -->
-            ${futureSectionHTML}
           </div>
         </div>
       `;
@@ -2841,7 +2512,7 @@
                 <div class="p-5 rounded-2xl bg-[#080B12]/80 border border-white/5 space-y-1.5 text-center sm:text-left">
                   <div class="text-[10px] font-mono text-[#B9DDF7] uppercase tracking-wider">Executive Salons</div>
                   <div class="text-sm font-semibold text-white">Chatham House Records</div>
-                  <p class="text-xs text-[#8993A3]">Key executive insights archived in Echo Journal.</p>
+                  <p class="text-xs text-[#8993A3]">Key executive insights and post-event summaries.</p>
                 </div>
                 <div class="p-5 rounded-2xl bg-[#080B12]/80 border border-white/5 space-y-1.5 text-center sm:text-left">
                   <div class="text-[10px] font-mono text-[#B9DDF7] uppercase tracking-wider">Cultural Evenings</div>
@@ -3129,7 +2800,7 @@
                   { q: 'What are the criteria for attendance?', a: 'Attendance is curated for senior executives, entrepreneurs, creative architects, and civic leaders. Credential requests are reviewed on a rolling basis to ensure high-trust dialogue.' },
                   { q: 'When will venue details be released?', a: 'Location is currently To Be Announced. Venue details and arrival instructions will be transmitted directly to confirmed guests upon formal announcement.' },
                   { q: 'What is the required dress code?', a: 'Executive Black Tie or Refined Cocktail Attire is requested to reflect the institutional dignity of the evening.' },
-                  { q: 'Will session recordings or transcripts be made public?', a: 'High-resolution post-event photography and selective editorial summaries will publish in Echo Journal. Private roundtable exchanges operate under Chatham House Rule to preserve candid dialogue.' }
+                  { q: 'Will session recordings or transcripts be made public?', a: 'High-resolution post-event photography and selective post-event summaries will be shared with credentialed guests. Private roundtable exchanges operate under Chatham House Rule to preserve candid dialogue.' }
                 ].map((faq, i) => `
                   <div class="p-6 rounded-2xl glass-panel space-y-2 border border-[#C6CBD3]/15">
                     <h4 class="font-serif text-lg text-white">${faq.q}</h4>
@@ -3509,7 +3180,7 @@
               ${[
                 { title: 'High-Trust Proximity', desc: 'Direct engagement with senior decision-makers, founders, and cultural architects in meticulously curated, non-transactional rooms.' },
                 { title: 'Institutional Alignment', desc: 'Collaborate with a parent holding company governed by BlackRock-grade rigor, legal transparency, and generational horizons.' },
-                { title: 'Cross-Pillar Amplification', desc: 'Extend brand presence across physical gatherings (Echo Experiences), editorial perspectives (Echo Journal), and philanthropic initiatives (Echo Foundation).' }
+                { title: 'Cross-Pillar Amplification', desc: 'Extend brand presence across physical gatherings (Echo Experiences) and philanthropic initiatives (Echo Foundation).' }
               ].map((item, i) => `
                 <div data-aos="fade-up" style="transition-delay: ${i * 80}ms" class="p-8 rounded-2xl glass-panel space-y-3 border border-[#C6CBD3]/15">
                   <div class="text-xs font-mono text-[#B9DDF7]">ADVANTAGE / 0${i + 1}</div>
@@ -3563,7 +3234,7 @@
                     deliverables: [
                       'Featured positioning in high-profile panel conversations',
                       'Curated audience engagement in intimate settings',
-                      'Inclusion in forthcoming Echo Journal dispatches',
+                      'Inclusion in curated post-event briefings and highlights',
                       'Direct engagement with fellow vanguard leaders'
                     ],
                     ctaCategory: 'Speakers & Thought Leaders'
@@ -3905,7 +3576,7 @@
       },
       ecosystem: {
         title: 'Our Ecosystem — ECHO FOREVER LLC',
-        description: 'Explore the five strategic pillars of ECHO FOREVER: Echo Experiences, Echo Foundation, Echo Collective, Echo Ventures, and Echo Journal.'
+        description: 'Explore the primary launch platforms of ECHO FOREVER: Echo Experiences and Echo Foundation.'
       },
       experiences: {
         title: 'Echo Experiences — Initial Operating Focus | ECHO FOREVER LLC',
@@ -4041,7 +3712,7 @@
       const modalRoot = document.getElementById('modal-root');
       const hashPage = window.location.hash.replace(/^#\/?/, '');
       const legalKeys = ['terms', 'privacy', 'cookies', 'event-terms', 'foundation-disclaimer'];
-      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'partnerships', 'contact', 'collective', 'ventures', 'journal'];
+      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'partnerships', 'contact'];
 
       if (legalKeys.includes(hashPage)) {
         openLegalModal(hashPage, false);
@@ -4094,7 +3765,7 @@
     function initRouteFromURL() {
       const hashPage = window.location.hash.replace(/^#\/?/, '');
       const legalKeys = ['terms', 'privacy', 'cookies', 'event-terms', 'foundation-disclaimer'];
-      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'partnerships', 'contact', 'collective', 'ventures', 'journal'];
+      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'partnerships', 'contact'];
 
       if (legalKeys.includes(hashPage)) {
         state.activePage = 'home';
@@ -4159,13 +3830,9 @@
           container.innerHTML = getFirstEchoHTML();
           break;
         case 'collective':
-          container.innerHTML = getCollectiveHTML();
-          break;
         case 'ventures':
-          container.innerHTML = getVenturesHTML();
-          break;
         case 'journal':
-          container.innerHTML = getJournalHTML();
+          container.innerHTML = getEcosystemHTML();
           break;
         case 'foundation':
           container.innerHTML = getFoundationHTML();
