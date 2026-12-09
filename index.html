@@ -736,8 +736,11 @@
        ========================================================================== -->
   <script>
     // ==========================================================================
-    // 1. CORPORATE DATA SOURCE OF TRUTH
+    // 1. CORPORATE DATA SOURCE OF TRUTH & PORTAL CONFIGURATION
     // ==========================================================================
+    // Configurable future donation portal URL for HAITI 100 (drop in live Stripe/donation URL when active)
+    const DONATION_PORTAL_URL = '';
+
     const ECOSYSTEM_PILLARS = [
       {
         id: 'experiences',
@@ -1760,12 +1763,12 @@
                   </div>
                 </div>
 
-                <div data-aos="fade-left" class="lg:col-span-5">
+                <div data-aos="fade-left" class="lg:col-span-5 space-y-6">
                   <div class="rounded-2xl overflow-hidden border border-[#C7AD7A]/35 relative">
                     <img
                       src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1000&q=85"
                       alt="Echo Foundation Stewardship"
-                      class="w-full h-[440px] object-cover"
+                      class="w-full h-[320px] object-cover"
                     />
                     <div class="absolute inset-0 bg-gradient-to-t from-[#080B12] via-[#080B12]/40 to-transparent"></div>
                     <div class="absolute bottom-6 left-6 right-6">
@@ -1775,6 +1778,29 @@
                       <div class="font-serif text-2xl text-white">
                         Education, Youth, Community & Haiti
                       </div>
+                    </div>
+                  </div>
+
+                  <!-- Featured Initiative: HAITI 100 -->
+                  <div class="p-6 rounded-2xl bg-[#080B12]/90 border border-[#B9DDF7]/35 shadow-[0_12px_35px_rgba(185,221,247,0.08)] space-y-3.5 relative overflow-hidden">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#B9DDF7]/15 border border-[#B9DDF7]/35 text-[9.5px] font-mono uppercase tracking-[0.18em] text-[#B9DDF7]">
+                        <span class="w-1.5 h-1.5 rounded-full bg-[#B9DDF7] animate-pulse"></span>
+                        <span>An Initiative of ECHO FOUNDATION</span>
+                      </span>
+                    </div>
+                    <div>
+                      <h3 class="font-serif text-2xl sm:text-3xl text-white tracking-tight">HAITI 100</h3>
+                      <p class="font-serif italic text-sm text-[#B9DDF7] mt-0.5">One Diaspora. One Mission. A Better Haiti.</p>
+                    </div>
+                    <p class="text-xs sm:text-sm text-[#C6CBD3] leading-relaxed">
+                      A collective call to action uniting the Haitian diaspora and supporters worldwide to support education, food security, community development, youth empowerment, and healthcare across Haiti.
+                    </p>
+                    <div class="pt-1">
+                      <button onclick="navigateTo('haiti-100')" class="magnetic-btn w-full inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-xs uppercase tracking-[0.16em] font-semibold bg-gradient-to-r from-[#B9DDF7] via-[#96CCF3] to-[#78BCEB] text-[#080B12] hover:shadow-[0_0_24px_rgba(185,221,247,0.3)] transition-all cursor-pointer">
+                        <span>EXPLORE HAITI 100</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -3105,6 +3131,35 @@
               </p>
             </div>
 
+            <!-- Featured Initiative: HAITI 100 (An Initiative of ECHO FOUNDATION) -->
+            <div data-aos="fade-up" class="rounded-3xl glass-panel border border-[#B9DDF7]/35 bg-gradient-to-br from-[#101827] via-[#0B1220] to-[#080B12] p-8 sm:p-10 lg:p-14 relative overflow-hidden shadow-[0_20px_60px_rgba(185,221,247,0.08)]">
+              <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full pointer-events-none opacity-15 blur-[100px]" style="background: radial-gradient(circle, #B9DDF7, #78BCEB);"></div>
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+                <div class="lg:col-span-8 space-y-4">
+                  <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#B9DDF7]/15 border border-[#B9DDF7]/35 text-[11px] font-mono uppercase tracking-[0.2em] text-[#B9DDF7]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#B9DDF7] animate-pulse"></span>
+                    <span>An Initiative of ECHO FOUNDATION</span>
+                  </div>
+                  <h2 class="font-serif text-3xl sm:text-5xl text-white tracking-tight">HAITI 100</h2>
+                  <p class="font-serif italic text-lg sm:text-xl text-[#B9DDF7]">
+                    One Diaspora. One Mission. A Better Haiti.
+                  </p>
+                  <p class="text-sm sm:text-base text-[#C6CBD3] leading-relaxed max-w-2xl">
+                    Haiti 100 is a collective call to action uniting the Haitian diaspora and supporters worldwide to invest in the future of Haiti—supporting education, food security, community development, youth empowerment, and healthcare.
+                  </p>
+                </div>
+                <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3.5 lg:items-end">
+                  <button
+                    onclick="navigateTo('haiti-100')"
+                    class="magnetic-btn w-full lg:w-auto inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.16em] font-semibold bg-gradient-to-r from-[#B9DDF7] via-[#96CCF3] to-[#78BCEB] text-[#080B12] shadow-[0_0_28px_rgba(185,221,247,0.22)] hover:shadow-[0_0_38px_rgba(185,221,247,0.38)] transition-all cursor-pointer"
+                  >
+                    <span>EXPLORE HAITI 100</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
             <!-- 4 Substantive Impact Areas -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
               ${[
@@ -3146,6 +3201,252 @@
                 </button>
               </div>
             </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // --- VIEW 8B: HAITI 100 (AN INITIATIVE OF ECHO FOUNDATION) ---
+    function getHaiti100HTML() {
+      const shareUrl = getHaiti100ShareUrl();
+      const shareTitle = 'HAITI 100 — One Diaspora. One Mission. A Better Haiti.';
+      const shareText = 'Haiti 100 is an initiative of Echo Foundation uniting the Haitian diaspora and supporters worldwide to invest in the future of Haiti.';
+      const encodedUrl = encodeURIComponent(shareUrl);
+      const encodedTitle = encodeURIComponent(shareTitle);
+      const encodedText = encodeURIComponent(`${shareTitle} ${shareText}`);
+
+      const focusPillars = [
+        { num: '01', title: 'Education', icon: 'book-open', desc: 'Expanding learning pathways, academic access, and educational foundations for future generations.' },
+        { num: '02', title: 'Food Security', icon: 'sprout', desc: 'Supporting essential nourishment, agricultural resilience, and dependable community food access.' },
+        { num: '03', title: 'Community Development', icon: 'building-2', desc: 'Strengthening local neighborhoods, civic capacity, and sustainable community infrastructure.' },
+        { num: '04', title: 'Youth Empowerment', icon: 'sparkles', desc: 'Creating mentorship, skills, and pathways to opportunity for Haiti’s next generation.' },
+        { num: '05', title: 'Healthcare', icon: 'heart-pulse', desc: 'Advancing access to essential medical care, preventative support, and community well-being.' }
+      ];
+
+      return `
+        <div class="py-14 lg:py-24 relative overflow-hidden">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 lg:space-y-24">
+
+            <!-- Return Breadcrumb to ECHO FOUNDATION -->
+            <div data-aos="fade-down" class="flex flex-wrap items-center justify-between gap-4">
+              <button
+                onclick="navigateTo('foundation')"
+                class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-[#B9DDF7] hover:text-white transition-colors cursor-pointer"
+              >
+                <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                <span>Return to ECHO FOUNDATION</span>
+              </button>
+              <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-[#8993A3]">
+                ECHO FOUNDATION / INITIATIVE
+              </span>
+            </div>
+
+            <!-- Hero Header -->
+            <section class="rounded-3xl glass-panel border border-[#B9DDF7]/30 bg-gradient-to-b from-[#101827]/90 via-[#0B1220]/90 to-[#080B12] p-8 sm:p-12 lg:p-16 relative overflow-hidden">
+              <div class="absolute -top-28 -right-28 w-96 h-96 rounded-full pointer-events-none opacity-20 blur-[110px]" style="background: radial-gradient(circle, #B9DDF7, #78BCEB);"></div>
+              <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full pointer-events-none opacity-10 blur-[90px]" style="background: radial-gradient(circle, #96CCF3, #080B12);"></div>
+
+              <div data-aos="fade-up" class="max-w-4xl space-y-6 relative z-10">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#B9DDF7]/15 border border-[#B9DDF7]/40 text-xs font-mono uppercase tracking-[0.22em] text-[#B9DDF7]">
+                  <span class="w-2 h-2 rounded-full bg-[#B9DDF7] animate-pulse"></span>
+                  <span>AN INITIATIVE OF ECHO FOUNDATION</span>
+                </div>
+
+                <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.03]">
+                  HAITI 100
+                </h1>
+
+                <p class="font-serif italic text-xl sm:text-2xl lg:text-3xl text-[#B9DDF7] leading-snug">
+                  One Diaspora. One Mission. A Better Haiti.
+                </p>
+
+                <!-- Primary Action Buttons: DONATE NOW & SHARE THE MOVEMENT -->
+                <div class="pt-4 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-4">
+                  <button
+                    onclick="handleHaiti100Donate()"
+                    class="magnetic-btn inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.18em] font-semibold bg-gradient-to-r from-[#B9DDF7] via-[#96CCF3] to-[#78BCEB] text-[#080B12] shadow-[0_0_30px_rgba(185,221,247,0.25)] hover:shadow-[0_0_42px_rgba(185,221,247,0.4)] border border-white/40 transition-all cursor-pointer"
+                  >
+                    <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                    <span>DONATE NOW</span>
+                  </button>
+
+                  <button
+                    onclick="handleHaiti100Share()"
+                    aria-expanded="false"
+                    aria-controls="haiti100-share-panel"
+                    id="haiti100-share-btn"
+                    class="magnetic-btn inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.18em] font-medium bg-[#101827]/85 text-white border border-[#B9DDF7]/35 hover:border-[#B9DDF7] hover:bg-[#172133] transition-all cursor-pointer"
+                  >
+                    <i data-lucide="share-2" class="w-4 h-4 text-[#B9DDF7]"></i>
+                    <span>SHARE THE MOVEMENT</span>
+                  </button>
+                </div>
+
+                <!-- Institutional Fallback Share Panel -->
+                <div id="haiti100-share-panel" class="hidden pt-4">
+                  <div class="p-4 sm:p-5 rounded-2xl bg-[#080B12]/90 border border-[#B9DDF7]/25 space-y-3 max-w-2xl">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-[10.5px] font-mono uppercase tracking-[0.2em] text-[#B9DDF7]">Share HAITI 100</span>
+                      <button onclick="toggleHaiti100SharePanel(false)" class="text-[#8993A3] hover:text-white transition-colors cursor-pointer" aria-label="Close share options">
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                      </button>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2.5">
+                      <button
+                        onclick="copyHaiti100Link()"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-medium bg-[#B9DDF7]/15 text-[#B9DDF7] border border-[#B9DDF7]/35 hover:bg-[#B9DDF7] hover:text-[#080B12] transition-all cursor-pointer"
+                      >
+                        <i data-lucide="link" class="w-3.5 h-3.5"></i>
+                        <span>Copy Link</span>
+                      </button>
+                      <a
+                        href="https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-medium bg-[#101827] text-white border border-white/15 hover:border-[#B9DDF7]/60 transition-all"
+                      >
+                        <i data-lucide="linkedin" class="w-3.5 h-3.5 text-[#B9DDF7]"></i>
+                        <span>LinkedIn</span>
+                      </a>
+                      <a
+                        href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-medium bg-[#101827] text-white border border-white/15 hover:border-[#B9DDF7]/60 transition-all"
+                      >
+                        <i data-lucide="send" class="w-3.5 h-3.5 text-[#B9DDF7]"></i>
+                        <span>X</span>
+                      </a>
+                      <a
+                        href="https://wa.me/?text=${encodedText}%20${encodedUrl}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-medium bg-[#101827] text-white border border-white/15 hover:border-[#B9DDF7]/60 transition-all"
+                      >
+                        <i data-lucide="message-circle" class="w-3.5 h-3.5 text-[#B9DDF7]"></i>
+                        <span>WhatsApp</span>
+                      </a>
+                      <a
+                        href="mailto:?subject=${encodedTitle}&body=${encodedText}%0A%0A${encodedUrl}"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-medium bg-[#101827] text-white border border-white/15 hover:border-[#B9DDF7]/60 transition-all"
+                      >
+                        <i data-lucide="mail" class="w-3.5 h-3.5 text-[#B9DDF7]"></i>
+                        <span>Email</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Our Mission Section (Exact Approved Verbatim Copy) -->
+            <section data-aos="fade-up" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+              <div class="lg:col-span-4 space-y-3">
+                <div class="text-xs font-mono uppercase tracking-[0.22em] text-[#B9DDF7]">
+                  COLLECTIVE PURPOSE
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight">
+                  Our Mission
+                </h2>
+                <div class="w-12 h-[1px] bg-gradient-to-r from-[#B9DDF7] to-transparent pt-1"></div>
+              </div>
+
+              <div class="lg:col-span-8 space-y-6 text-base sm:text-lg text-[#C6CBD3] leading-relaxed p-8 sm:p-10 rounded-3xl glass-panel border border-[#C6CBD3]/15">
+                <p class="text-white/95">
+                  Haiti 100 is a collective call to action uniting the Haitian diaspora and supporters worldwide to invest in the future of Haiti.
+                </p>
+                <p>
+                  Through collective giving, we aim to support education, food security, community development, youth empowerment, and healthcare—laying the foundation for a stronger, more sustainable Haiti.
+                </p>
+                <p class="text-white font-medium">
+                  We believe in the power of collective action. Because when we stand together, our contributions transcend generations, transforming resources into opportunities and hope into lasting impact.
+                </p>
+              </div>
+            </section>
+
+            <!-- Five Focus Pillars -->
+            <section class="space-y-10">
+              <div data-aos="fade-up" class="max-w-3xl space-y-3">
+                <div class="text-xs font-mono uppercase tracking-[0.22em] text-[#B9DDF7]">
+                  FIVE FOCUS PILLARS
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl text-white tracking-tight">
+                  Foundations for a Stronger, More Sustainable Haiti.
+                </h2>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6">
+                ${focusPillars.map((pillar, idx) => `
+                  <div
+                    data-aos="fade-up"
+                    style="transition-delay: ${idx * 70}ms"
+                    class="${idx < 3 ? 'lg:col-span-2' : 'lg:col-span-3'} p-7 sm:p-8 rounded-2xl glass-panel border border-[#B9DDF7]/20 hover:border-[#B9DDF7]/50 transition-all flex flex-col justify-between space-y-6"
+                  >
+                    <div class="flex items-center justify-between">
+                      <span class="text-xs font-mono text-[#B9DDF7] tracking-[0.18em]">PILLAR / ${pillar.num}</span>
+                      <div class="w-10 h-10 rounded-xl bg-[#B9DDF7]/10 border border-[#B9DDF7]/30 flex items-center justify-center text-[#B9DDF7]">
+                        <i data-lucide="${pillar.icon}" class="w-5 h-5"></i>
+                      </div>
+                    </div>
+                    <div class="space-y-2.5">
+                      <h3 class="font-serif text-2xl text-white">${pillar.title}</h3>
+                      <p class="text-sm text-[#C6CBD3] leading-relaxed">${pillar.desc}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+
+            <!-- Closing Rallying Statement & Institutional CTA -->
+            <section data-aos="zoom-in" class="rounded-3xl glass-panel border border-[#B9DDF7]/35 bg-gradient-to-br from-[#101827] via-[#0B1220] to-[#080B12] p-8 sm:p-12 lg:p-16 text-center space-y-8 relative overflow-hidden">
+              <div class="absolute inset-0 pointer-events-none opacity-15" style="background: radial-gradient(circle at 50% 0%, #B9DDF7, transparent 65%);"></div>
+              <div class="relative z-10 max-w-4xl mx-auto space-y-5">
+                <div class="text-xs font-mono uppercase tracking-[0.24em] text-[#B9DDF7]">
+                  AN INITIATIVE OF ECHO FOUNDATION
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight leading-tight">
+                  Unity Is Strength. Our Homeland. Our Responsibility. Our Legacy.
+                </h2>
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                  <button
+                    onclick="handleHaiti100Donate()"
+                    class="magnetic-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.18em] font-semibold bg-gradient-to-r from-[#B9DDF7] via-[#96CCF3] to-[#78BCEB] text-[#080B12] shadow-[0_0_28px_rgba(185,221,247,0.22)] hover:shadow-[0_0_38px_rgba(185,221,247,0.38)] transition-all cursor-pointer"
+                  >
+                    <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                    <span>DONATE NOW</span>
+                  </button>
+                  <button
+                    onclick="handleHaiti100Share()"
+                    class="magnetic-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.18em] font-medium bg-[#101827]/85 text-white border border-[#B9DDF7]/35 hover:border-[#B9DDF7] transition-all cursor-pointer"
+                  >
+                    <i data-lucide="share-2" class="w-4 h-4 text-[#B9DDF7]"></i>
+                    <span>SHARE THE MOVEMENT</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <!-- Governance & Compliance Notice -->
+            <div class="p-6 rounded-2xl bg-[#101827]/60 border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1 max-w-3xl">
+                <div class="text-[10.5px] font-mono uppercase tracking-[0.2em] text-[#B9DDF7]">
+                  Institutional Attribution & Compliance Notice
+                </div>
+                <p class="text-xs text-[#8993A3] leading-relaxed">
+                  HAITI 100 is an initiative of ECHO FOUNDATION, distinct from ECHO FOREVER LLC. Online giving for HAITI 100 is currently being finalized alongside Echo Foundation’s legal and compliance structure. No representation of active 501(c)(3) tax-exempt status or tax-deductibility is made prior to formal confirmation under applicable law.
+                </p>
+              </div>
+              <div class="shrink-0">
+                <button
+                  onclick="openLegalModal('foundation-disclaimer')"
+                  class="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-[0.16em] text-[#B9DDF7] hover:text-white underline underline-offset-4 cursor-pointer"
+                >
+                  <span>Foundation Disclaimer</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+
           </div>
         </div>
       `;
@@ -3590,6 +3891,10 @@
         title: 'Echo Foundation — Community Development & Youth Opportunity | ECHO FOREVER',
         description: 'Development-focus philanthropic initiative focused on education, youth opportunity, cultural preservation, and institutional strengthening.'
       },
+      'haiti-100': {
+        title: 'HAITI 100 — An Initiative of ECHO FOUNDATION',
+        description: 'One Diaspora. One Mission. A Better Haiti. Haiti 100 is an initiative of Echo Foundation uniting the Haitian diaspora and supporters worldwide to invest in the future of Haiti.'
+      },
       partnerships: {
         title: 'Institutional Partnerships & Sponsorship — ECHO FOREVER LLC',
         description: 'Collaborate with ECHO FOREVER LLC across corporate sponsorships, event partnerships, thought leadership, cultural collaborations, and community initiatives.'
@@ -3712,7 +4017,7 @@
       const modalRoot = document.getElementById('modal-root');
       const hashPage = window.location.hash.replace(/^#\/?/, '');
       const legalKeys = ['terms', 'privacy', 'cookies', 'event-terms', 'foundation-disclaimer'];
-      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'partnerships', 'contact'];
+      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'haiti-100', 'partnerships', 'contact'];
 
       if (legalKeys.includes(hashPage)) {
         openLegalModal(hashPage, false);
@@ -3765,7 +4070,7 @@
     function initRouteFromURL() {
       const hashPage = window.location.hash.replace(/^#\/?/, '');
       const legalKeys = ['terms', 'privacy', 'cookies', 'event-terms', 'foundation-disclaimer'];
-      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'partnerships', 'contact'];
+      const allKnownRoutes = ['home', 'about', 'ecosystem', 'experiences', 'the-first-echo', 'foundation', 'haiti-100', 'partnerships', 'contact'];
 
       if (legalKeys.includes(hashPage)) {
         state.activePage = 'home';
@@ -3836,6 +4141,9 @@
           break;
         case 'foundation':
           container.innerHTML = getFoundationHTML();
+          break;
+        case 'haiti-100':
+          container.innerHTML = getHaiti100HTML();
           break;
         case 'partnerships':
           container.innerHTML = getPartnershipsHTML();
@@ -4309,7 +4617,7 @@
       }, 450);
     }
 
-    // --- MODALS (EVENT RSVP, ARTICLE READER, LEGAL POLICIES) ---
+    // --- MODALS (EVENT RSVP, ARTICLE READER, LEGAL POLICIES, HAITI 100) ---
     function closeModal(updateHash = true) {
       const root = document.getElementById('modal-root');
       if (root) root.innerHTML = '';
@@ -4322,6 +4630,219 @@
           const targetUrl = state.activePage === 'home' ? window.location.pathname : `${window.location.pathname}#${state.activePage}`;
           window.history.pushState({ page: state.activePage, inquiryCategory: state.inquiryCategory }, '', targetUrl);
         }
+      }
+    }
+
+    function showToast(message) {
+      let existing = document.getElementById('echo-toast');
+      if (existing) existing.remove();
+
+      const toast = document.createElement('div');
+      toast.id = 'echo-toast';
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      toast.className = 'fixed bottom-6 left-1/2 -translate-x-1/2 z-[120] inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-[#101827] text-white text-xs font-mono uppercase tracking-[0.16em] border border-[#B9DDF7]/50 shadow-[0_12px_35px_rgba(0,0,0,0.6)] transition-opacity duration-300';
+      toast.innerHTML = `<span class="w-2 h-2 rounded-full bg-[#B9DDF7]"></span><span>${message}</span>`;
+      document.body.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        setTimeout(() => toast.remove(), 300);
+      }, 2400);
+    }
+
+    function getHaiti100ShareUrl() {
+      const base = (window.location.origin && window.location.origin !== 'null')
+        ? `${window.location.origin}${window.location.pathname}`
+        : 'https://echoforevergroup.com/';
+      return `${base}#haiti-100`;
+    }
+
+    function toggleHaiti100SharePanel(forceState) {
+      const panel = document.getElementById('haiti100-share-panel');
+      const btn = document.getElementById('haiti100-share-btn');
+      if (!panel) return;
+      const shouldShow = typeof forceState === 'boolean' ? forceState : panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', !shouldShow);
+      if (btn) btn.setAttribute('aria-expanded', shouldShow ? 'true' : 'false');
+      if (shouldShow && typeof lucide !== 'undefined') lucide.createIcons();
+    }
+
+    async function handleHaiti100Share() {
+      const shareData = {
+        title: 'HAITI 100 — One Diaspora. One Mission. A Better Haiti.',
+        text: 'Haiti 100 is an initiative of Echo Foundation uniting the Haitian diaspora and supporters worldwide to invest in the future of Haiti.',
+        url: getHaiti100ShareUrl()
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      toggleHaiti100SharePanel();
+    }
+
+    async function copyHaiti100Link() {
+      const url = getHaiti100ShareUrl();
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(url);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        showToast('Link Copied');
+      } catch (e) {
+        showToast('Copy Unavailable — Use Share Links');
+      }
+    }
+
+    function handleHaiti100Donate() {
+      if (typeof DONATION_PORTAL_URL === 'string' && DONATION_PORTAL_URL.trim().length > 0) {
+        window.open(DONATION_PORTAL_URL.trim(), '_blank', 'noopener,noreferrer');
+        return;
+      }
+      openHaiti100DonateModal();
+    }
+
+    function openHaiti100DonateModal() {
+      const root = document.getElementById('modal-root');
+      if (!root) return;
+
+      root.innerHTML = `
+        <div
+          class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#080B12]/85 backdrop-blur-xl overflow-y-auto"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="haiti100-donate-title"
+          onclick="if (event.target === this) closeModal(false)"
+        >
+          <div class="relative w-full max-w-xl rounded-3xl glass-panel border border-[#B9DDF7]/35 bg-gradient-to-b from-[#101827] to-[#080B12] p-6 sm:p-8 lg:p-10 my-8 shadow-[0_25px_70px_rgba(0,0,0,0.65)]">
+            <div class="absolute top-4 right-4 z-10">
+              <button
+                onclick="closeModal(false)"
+                class="p-2.5 rounded-full bg-[#080B12]/85 text-white hover:text-[#B9DDF7] border border-white/10 hover:border-white/30 cursor-pointer shadow-lg transition-colors"
+                aria-label="Close modal"
+              >
+                <i data-lucide="x" class="w-5 h-5"></i>
+              </button>
+            </div>
+
+            <div class="space-y-6">
+              <div class="space-y-2.5 pr-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#B9DDF7]/15 border border-[#B9DDF7]/35 text-[10px] font-mono uppercase tracking-[0.2em] text-[#B9DDF7]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#B9DDF7] animate-pulse"></span>
+                  <span>AN INITIATIVE OF ECHO FOUNDATION</span>
+                </div>
+                <h3 id="haiti100-donate-title" class="font-serif text-2xl sm:text-3xl text-white tracking-tight">
+                  HAITI 100 — Future Donation Portal
+                </h3>
+                <p class="font-serif italic text-sm text-[#B9DDF7]">
+                  One Diaspora. One Mission. A Better Haiti.
+                </p>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-[#080B12]/85 border border-[#B9DDF7]/25 space-y-2.5 text-xs sm:text-sm text-[#C6CBD3] leading-relaxed">
+                <p>
+                  The HAITI 100 online donation portal is currently being finalized alongside Echo Foundation’s legal and compliance structure.
+                </p>
+                <p class="text-[#8993A3] text-xs leading-relaxed">
+                  ECHO FOUNDATION is distinct from ECHO FOREVER LLC. No public charitable donations are processed on this page at this time, and no claim of active 501(c)(3) tax-exempt status or tax-deductibility is made prior to formal confirmation under applicable law.
+                </p>
+                <div class="pt-1">
+                  <button
+                    onclick="openLegalModal('foundation-disclaimer')"
+                    class="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-[0.14em] text-[#B9DDF7] hover:text-white underline underline-offset-4 cursor-pointer"
+                  >
+                    <span>Read Foundation Disclaimer</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div id="haiti100-notify-container" class="space-y-4">
+                <div class="text-xs font-mono uppercase tracking-[0.18em] text-white">
+                  Notify Me When Giving Opens
+                </div>
+                <form onsubmit="handleHaiti100NotifySubmit(event)" class="space-y-3.5">
+                  <div>
+                    <label for="h100-name" class="block text-[11px] font-mono uppercase tracking-wider text-[#8993A3] mb-1.5">Full Name (Optional)</label>
+                    <input
+                      id="h100-name"
+                      type="text"
+                      placeholder="Your name"
+                      class="w-full px-4 py-3 rounded-xl bg-[#080B12]/90 border border-[#C6CBD3]/20 text-sm text-white placeholder-[#8993A3]/60 focus:outline-none focus:border-[#B9DDF7]"
+                    />
+                  </div>
+                  <div>
+                    <label for="h100-email" class="block text-[11px] font-mono uppercase tracking-wider text-[#8993A3] mb-1.5">Email Address *</label>
+                    <input
+                      id="h100-email"
+                      type="email"
+                      required
+                      placeholder="you@domain.com"
+                      class="w-full px-4 py-3 rounded-xl bg-[#080B12]/90 border border-[#C6CBD3]/20 text-sm text-white placeholder-[#8993A3]/60 focus:outline-none focus:border-[#B9DDF7]"
+                    />
+                  </div>
+                  <button
+                    type="submit"
+                    class="magnetic-btn w-full inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold bg-gradient-to-r from-[#B9DDF7] via-[#96CCF3] to-[#78BCEB] text-[#080B12] hover:shadow-[0_0_24px_rgba(185,221,247,0.3)] transition-all cursor-pointer"
+                  >
+                    <i data-lucide="bell" class="w-4 h-4"></i>
+                    <span>Notify Me When Giving Opens</span>
+                  </button>
+                </form>
+
+                <div class="pt-2 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#8993A3]">
+                  <span>Institutional or community partner?</span>
+                  <button
+                    onclick="closeModal(false); navigateTo('contact', { inquiryCategory: 'Foundation' });"
+                    class="text-[#B9DDF7] hover:text-white underline underline-offset-4 cursor-pointer text-left sm:text-right"
+                  >
+                    Contact Foundation Desk
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.body.style.overflow = 'hidden';
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    }
+
+    function handleHaiti100NotifySubmit(e) {
+      e.preventDefault();
+      const emailInput = document.getElementById('h100-email');
+      const container = document.getElementById('haiti100-notify-container');
+      const email = emailInput ? emailInput.value.trim() : '';
+      if (!email || !email.includes('@')) return;
+
+      if (container) {
+        container.innerHTML = `
+          <div class="p-5 rounded-2xl bg-[#B9DDF7]/10 border border-[#B9DDF7]/35 space-y-2 text-center">
+            <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#B9DDF7]/20 text-[#B9DDF7] mx-auto">
+              <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            </div>
+            <div class="font-serif text-xl text-white">Notification Request Recorded</div>
+            <p class="text-xs text-[#C6CBD3] leading-relaxed">
+              We have noted <span class="text-[#B9DDF7]">${email.replace(/</g, '&lt;')}</span> for updates when the HAITI 100 online giving portal officially opens. For direct institutional correspondence, email <a href="mailto:info@echoforevergroup.com" class="text-[#B9DDF7] underline">info@echoforevergroup.com</a>.
+            </p>
+          </div>
+        `;
+        if (typeof lucide !== 'undefined') lucide.createIcons();
       }
     }
 

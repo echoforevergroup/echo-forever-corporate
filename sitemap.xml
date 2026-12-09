@@ -31,10 +31,16 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://olamicreas.github.io/echo-forever-corporate/#foundation</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://echoforevergroup.com/#foundation</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://echoforevergroup.com/#haiti-100</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://olamicreas.github.io/echo-forever-corporate/#partnerships</loc>
